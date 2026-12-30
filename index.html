@@ -1637,6 +1637,33 @@ body.intro-active .reveal-stagger > * { transition: none; }
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Contact only: preserve existing footer layout; wrap the longer address. */
+.footer-contact-link {
+  color: var(--gold-bright);
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.footer-contact-link:focus-visible { outline: 1px solid currentColor; outline-offset: 4px; }
+
+.contact-link { max-width: 100%; overflow-wrap: anywhere; box-sizing: border-box; }
+@media (max-width: 600px) {
+  .contact-link { font-size: clamp(11px, 3.2vw, 15px); padding: 14px 10px; letter-spacing: 0; cursor: auto; }
+}
+/* Keep updated metric labels readable on small roster cards. */
+.creator-stats > div { min-width: 0; }
+.creator-stat-label { overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .creator-stats { gap: 12px; }
+  .creator-stat-num { font-size: clamp(15px, 4.7vw, 22px); }
+  .creator-stat-label { letter-spacing: 0.08em; }
+}
 </style>
 </head>
 <body>
@@ -1927,9 +1954,9 @@ body.intro-active .reveal-stagger > * { transition: none; }
           <div class="creator-handle">@RADIBARAKAT</div>
           <p class="creator-bio italic">Arabic comedy &amp; lifestyle. Podcast-format reels.<br>The diaspora's mirror.</p>
           <div class="creator-stats">
-            <div><span class="creator-stat-num">242K+</span><span class="creator-stat-label">Cross-platform</span></div>
-            <div><span class="creator-stat-num">2.4M</span><span class="creator-stat-label">Reach 90D</span></div>
-            <div><span class="creator-stat-num">6.7%</span><span class="creator-stat-label">Engagement</span></div>
+            <div><span class="creator-stat-num">249K+</span><span class="creator-stat-label">Followers (sum)</span></div>
+            <div><span class="creator-stat-num">1.282M</span><span class="creator-stat-label">Views · 10 Reels</span></div>
+            <div><span class="creator-stat-num">128.2K</span><span class="creator-stat-label">Avg · 10 Reels</span></div>
           </div>
         </div>
       </a>
@@ -1949,9 +1976,9 @@ body.intro-active .reveal-stagger > * { transition: none; }
           <div class="creator-handle">@YOURPOP</div>
           <p class="creator-bio italic">Stocks, crypto &amp; market conviction.<br>Your pursuit of purpose.</p>
           <div class="creator-stats">
-            <div><span class="creator-stat-num">152K</span><span class="creator-stat-label">Subscribers</span></div>
-            <div><span class="creator-stat-num">12.1K</span><span class="creator-stat-label">Recent Views</span></div>
-            <div><span class="creator-stat-num">8.1%</span><span class="creator-stat-label">Engagement</span></div>
+            <div><span class="creator-stat-num">151K</span><span class="creator-stat-label">Subscribers</span></div>
+            <div><span class="creator-stat-num">61.1K</span><span class="creator-stat-label">Views · 10 videos</span></div>
+            <div><span class="creator-stat-num">6.1K</span><span class="creator-stat-label">Avg · 10 videos</span></div>
           </div>
         </div>
       </a>
@@ -2108,7 +2135,7 @@ body.intro-active .reveal-stagger > * { transition: none; }
     <span class="seal tl"></span><span class="seal tr"></span><span class="seal bl"></span><span class="seal br"></span>
     <div class="invitation-eyebrow"><span class="line"></span>Address the House<span class="line"></span></div>
     <p class="invitation-h">Reach the founder directly. Every message is read by <em>MJ.</em></p>
-    <a href="mailto:houseomeroe@gmail.com" class="contact-link">houseomeroe@gmail.com</a>
+    <a href="mailto:partnerships@houseofmeroe.com" class="contact-link">partnerships@houseofmeroe.com</a>
     <div class="invitation-meta">
       <div class="invitation-meta-item"><div class="key">Founder</div><div class="val">MJ</div></div>
       <div class="invitation-meta-item"><div class="key">Response</div><div class="val">24 hours, business days</div></div>
@@ -2122,7 +2149,7 @@ body.intro-active .reveal-stagger > * { transition: none; }
   <div class="footer-mark">HOUSE OF MEROË</div>
   <div class="footer-tagline italic">An atelier of representation — for the new MENA wave.</div>
   <div class="footer-meta">
-    <span>Est. MMXXVI</span><span>·</span><span>houseomeroe@gmail.com</span><span>·</span><span>By Invitation Only</span>
+    <span>Est. MMXXVI</span><span>·</span><a class="footer-contact-link" href="mailto:partnerships@houseofmeroe.com">partnerships@houseofmeroe.com</a><span>·</span><span>By Invitation Only</span>
   </div>
   <div class="footer-bottom">© MMXXVI House of Meroë · All Rights Reserved</div>
 </footer>
